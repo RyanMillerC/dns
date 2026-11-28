@@ -20,6 +20,7 @@ ff02::2         ip6-allrouters
 192.168.0.93	guac-3.taco.moe
 192.168.0.98	api.guac.taco.moe
 192.168.0.99	apps.guac.taco.moe
+192.168.0.99	apps.taco.moe
 192.168.0.100	bean.taco.moe
 192.168.0.100	bitwarden.taco.moe
 192.168.0.100	ca.taco.moe
