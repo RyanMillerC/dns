@@ -9,6 +9,17 @@ ff02::2         ip6-allrouters
 
 10.10.10.10     dns.taco.moe
 192.168.0.2	unifi.taco.moe
+192.168.0.50	lime.taco.moe
+192.168.0.81	pico-1.taco.moe
+192.168.0.82	pico-2.taco.moe
+192.168.0.83	pico-3.taco.moe
+192.168.0.88	api.pico.taco.moe
+192.168.0.89	apps.pico.taco.moe
+192.168.0.91	guac-1.taco.moe
+192.168.0.92	guac-2.taco.moe
+192.168.0.93	guac-3.taco.moe
+192.168.0.98	api.guac.taco.moe
+192.168.0.99	apps.guac.taco.moe
 192.168.0.100	bean.taco.moe
 192.168.0.100	bitwarden.taco.moe
 192.168.0.100	ca.taco.moe
@@ -19,6 +30,7 @@ ff02::2         ip6-allrouters
 192.168.0.100	mqtt.taco.moe
 192.168.0.100	pihole.taco.moe
 192.168.0.100	registry.taco.moe
+192.168.0.100	start.taco.moe
 192.168.0.100	vault.taco.moe
 192.168.0.101	nas.taco.moe
 192.168.0.102	vpn.taco.moe
