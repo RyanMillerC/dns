@@ -10,6 +10,7 @@ ff02::2         ip6-allrouters
 10.10.10.10     dns.taco.moe
 192.168.0.2	unifi.taco.moe
 192.168.0.50	lime.taco.moe
+192.168.0.51	hermes.taco.moe
 192.168.0.81	pico-1.taco.moe
 192.168.0.82	pico-2.taco.moe
 192.168.0.83	pico-3.taco.moe
