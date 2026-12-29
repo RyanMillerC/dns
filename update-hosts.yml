@@ -1,10 +1,12 @@
 - name: Update DNS hosts against local nameserver
   hosts: dns
   become: true
+  vars_files:
+    - ./dns_records.yml
   tasks:
     - name: Copy hosts file to nameserver
-      ansible.builtin.copy:
-        src: ./hosts
+      ansible.builtin.template:
+        src: ./hosts.j2
         dest: /etc/hosts
         owner: root
         group: root
@@ -12,8 +14,8 @@
       notify: Restart Pi-Hole
 
     - name: Copy Dnsmasq config to nameserver
-      ansible.builtin.copy:
-        src: ./dnsmasq.conf
+      ansible.builtin.template:
+        src: ./dnsmasq.conf.j2
         dest: /etc/dnsmasq.d/99-custom.conf
         owner: root
         group: root

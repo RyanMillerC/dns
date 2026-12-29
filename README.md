@@ -9,9 +9,8 @@ My Pi-Hole server is installed on a Raspberry Pi running Raspberry Pi OS.
 
 ## Usage
 
-1. Update *./hosts* with regular A-type records
-1. Update *./dnsmasq.conf*. with wildcard A-type records
+1. Update *./dns_records.yml* with A-type records, wildcards included
 1. In a terminal, run `$ make`
 
-If either file is changed on the Pi-Hole server, the Pi-Hole service will
+If either generated file changes on the Pi-Hole server, the Pi-Hole service will
 restart to make the change effective.
